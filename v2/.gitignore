@@ -1,0 +1,4 @@
+echo __pycache__/ > .gitignore
+echo *.pyc >> .gitignore
+echo detected_v2.png >> .gitignore
+echo detected_faces.png >> .gitignore
